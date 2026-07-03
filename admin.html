@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | Tropical Lawncare</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Tropical Lawncare</div>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="request.html" class="nav-link">Book a Day</a>
+        <a href="admin.html" class="nav-link active admin-only">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-card" id="adminShell">
+        <h1>Admin Booking Requests</h1>
+        <p>Approve requests and keep track of scheduled lawncare days.</p>
+
+        <div id="adminLogin" class="admin-login">
+          <label for="adminPassword">Enter admin password</label>
+          <input id="adminPassword" type="password" placeholder="Password" />
+          <button id="loginButton" class="button button-primary">Enter</button>
+          <p class="hint">Default password: tropicaladmin</p>
+        </div>
+
+        <div id="adminContent" class="admin-content hidden">
+          <div class="admin-actions">
+            <button id="refreshButton" class="button button-secondary">Refresh</button>
+            <button id="clearApprovedButton" class="button button-secondary">Clear Approved</button>
+            <button id="logoutButton" class="button button-secondary">Sign Out</button>
+          </div>
+
+          <div id="bookingPanels"></div>
+        </div>
+
+        <div id="adminMessage" class="message hidden"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Tropical Lawncare.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

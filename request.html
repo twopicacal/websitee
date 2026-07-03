@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request a Booking | Tropical Lawncare</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Tropical Lawncare</div>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="request.html" class="nav-link active">Book a Day</a>
+        <a href="admin.html" class="nav-link admin-only">Admin</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-card">
+        <h1>Request a Lawncare Day</h1>
+        <p>Pick the day you want service and send your booking request. No time selection required.</p>
+
+        <form id="bookingForm" class="booking-form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" required />
+
+          <label for="day">Preferred Day</label>
+          <input id="day" name="day" type="date" required />
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" placeholder="Tell us about your lawn or any special requests"></textarea>
+
+          <button type="submit" class="button button-primary">Send Request</button>
+        </form>
+
+        <div id="bookingMessage" class="message hidden"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Tropical Lawncare.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
